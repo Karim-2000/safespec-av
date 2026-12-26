@@ -21,6 +21,7 @@ SafeSpec AV explores how vision-language models (VLMs) can assist engineers in r
 | 13th Undergraduate Research & Innovation Competition (URIC) | Accepted as a finalist to present |
 | 17th Student Research Conference on Applied Computing (SRC 2026) | Invited to participate under the theme Human-AI Collaboration Toward a Sustainable Future |
 | IEEE International System-on-Chip Conference | Shortlisted and selected as a finalist to present research to an international academic and industry audience |
+| James Dyson Award (2026) | Finalist in the international design award celebrating and empowering the next generation of design engineers. [View published SafeSpec AI entry](https://www.jamesdysonaward.org/2026/project/safespec-ai) |
 
 The publication is documented in IEEE Access; other recognitions are reported by the project team.
 
