@@ -12,13 +12,17 @@ SafeSpec AV explores how vision-language models (VLMs) can assist engineers in r
 
 | Achievement | Recognition |
 | --- | --- |
-| IEEE Access publication (2025) | Peer-reviewed research, published July 7, 2025. [Read the paper](https://ieeexplore.ieee.org/document/11072138) |
-| AUS Engineering Senior Design Competition | Top 3 project |
-| AUS Undergraduate Research Grant (URG) | Research grant recipient |
-| Red Bull Basement UAE | National finalist, among the top 8 projects |
-| Undergraduate Research and Innovation Competition (URIC 2026) | Finalist |
+| AUS Senior Design Competition | Third place in the Computer Science category |
+| Red Bull Basement UAE Finals | National top 7 out of over 700 UAE applications; pitched to investors to explore startup funding |
+| IEEE Access | Peer-reviewed publication, July 7, 2025. [Read the paper](https://ieeexplore.ieee.org/document/11072138) |
+| AURAK Excellence Awards | Shortlisted nationally to present at the American University of Ras Al Khaimah |
+| Startup DOJO+ | Shortlisted for the startup development program |
+| AUS Undergraduate Research Award | Honorable mention |
+| 13th Undergraduate Research & Innovation Competition (URIC) | Accepted as a finalist to present |
+| 17th Student Research Conference on Applied Computing (SRC 2026) | Invited to participate under the theme Human-AI Collaboration Toward a Sustainable Future |
+| IEEE International System-on-Chip Conference | Shortlisted and selected as a finalist to present research to an international academic and industry audience |
 
-The publication is documented in IEEE Access; competition placements and grant recognition are reported by the project team.
+The publication is documented in IEEE Access; other recognitions are reported by the project team.
 
 ## Research methodology
 
