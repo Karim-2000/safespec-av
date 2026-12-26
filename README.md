@@ -8,6 +8,18 @@ Research-backed visual defect detection in autonomous vehicle software requireme
 
 SafeSpec AV explores how vision-language models (VLMs) can assist engineers in reviewing visual requirements for safety-critical autonomous vehicle software. It originated as a collaborative research project at the American University of Sharjah (AUS).
 
+## Achievements and recognition
+
+| Achievement | Recognition |
+| --- | --- |
+| IEEE Access publication (2025) | Peer-reviewed research, published July 7, 2025. [Read the paper](https://ieeexplore.ieee.org/document/11072138) |
+| AUS Engineering Senior Design Competition | Top 3 project |
+| AUS Undergraduate Research Grant (URG) | Research grant recipient |
+| Red Bull Basement UAE | National finalist, among the top 8 projects |
+| Undergraduate Research and Innovation Competition (URIC 2026) | Finalist |
+
+The publication is documented in IEEE Access; competition placements and grant recognition are reported by the project team.
+
 ## Research methodology
 
 The published study evaluated GPT-4, Gemini and ClaudeAI on 200 human-annotated traffic scenario images using soft (few-shot) prompting and chain-of-thought (CoT) prompting. Evaluation used precision, recall, F1-score and human-rated explanation correctness.
