@@ -1,38 +1,61 @@
 # SafeSpec AV
 
-AI-powered visual defect detection in autonomous vehicle software requirement specifications.
+Research-backed visual defect detection in autonomous vehicle software requirement specifications.
 
-**[Launch the interactive demo](https://karim-2000.github.io/safespec-av/)**
+**[Launch the interactive demo](https://karim-2000.github.io/safespec-av/)** | **[Read the IEEE Access paper](https://ieeexplore.ieee.org/document/11072138)**
 
 ## Overview
 
-SafeSpec AV explores how vision-language models (VLMs) can support requirements engineering by identifying visual defects in safety-critical autonomous vehicle specifications. The project originated as undergraduate research at the American University of Sharjah.
+SafeSpec AV explores how vision-language models (VLMs) can assist engineers in reviewing visual requirements for safety-critical autonomous vehicle software. It originated as a collaborative research project at the American University of Sharjah (AUS).
+
+## Research methodology
+
+The published study evaluated GPT-4, Gemini and ClaudeAI on 200 human-annotated traffic scenario images using soft (few-shot) prompting and chain-of-thought (CoT) prompting. Evaluation used precision, recall, F1-score and human-rated explanation correctness.
+
+### Defects evaluated
+
+- Symbolic ambiguity
+- Background/familiarity ambiguity
+- Focus ambiguity
+- Scope ambiguity
+- Local inconsistency
+- Spatial incompleteness
+
+### Published findings
+
+GPT-4 achieved the strongest overall performance in the published evaluation, including an F1-score of 0.63 for spatial incompleteness. CoT improved detection across defect types for Gemini and ClaudeAI and improved explanation quality across all three models. The study concluded that none of the models could fully automate requirements validation, particularly given limitations in domain-specific knowledge.
 
 ## Interactive demo
 
-- Six preloaded scenarios with visual requirements.
-- Model selection and structured defect analysis.
-- Severity scores, confidence values and recommendations.
-- Printable specification sheets.
+- Six preloaded visual scenarios
+- Model selection and structured defect analysis
+- Severity scores, confidence values and recommendations
+- Printable specification sheets
 
-**Important:** The public demo uses precomputed or scripted analysis results. It does not perform live model inference and is not a certified safety-validation tool.
+**Demo limitation:** Results are scripted, not live model inference or independently validated confidence estimates. This is a research demonstration, not a certified safety-validation tool.
 
-## Research focus
+## Publication
 
-The research investigates ambiguity, inconsistency and incompleteness in visual requirements, using structured defect classifications and multimodal prompting approaches.
+**Few-Shot Evaluation of Vision Language Models for Detecting Visual Defects in Autonomous Vehicle Software Requirement Specifications**
+
+Nabil Bukhary, Maaz Ahmad, Karim Rashad, Samarth Rai, Salsabeel Shapsough, Yara Kaddoura, Dana Dghaym and Imran Zualkernan.
+
+IEEE Access, volume 13, 2025. Published July 7, 2025.
+
+DOI: [10.1109/ACCESS.2025.3586554](https://doi.org/10.1109/ACCESS.2025.3586554)
+
+## Senior design team
+
+- Karim Rashad
+- Nabil Bukhary
+- Maaz Ahmad
+
+Advisors: Dr. Dana Dghaym and Dr. Imran Zualkernan (as credited in the 2026 competition poster).
 
 ## Getting started
 
-Visit the public demo above, or download `index.html` and open it in a modern browser. The standalone build requires no API keys, database or local server.
+Open the public demo or download `index.html` and open it in a modern browser. The standalone build requires no API keys, database or local server. The root `index.html` is the GitHub Pages deployment build.
 
-## Hosting
+## Licensing and status
 
-The static demonstration is hosted using GitHub Pages. The root `index.html` is the deployable build.
-
-## Contributors and research
-
-Developed as a collaborative senior design research project at the American University of Sharjah. Publication details and contributor credits can be added once verified against the original research materials.
-
-## Status
-
-Research prototype for demonstration and educational purposes. No open-source license has been specified.
+Research prototype for demonstration and educational purposes. The IEEE Access article is published under CC BY 4.0; this does not automatically license the application source or third-party imagery. No application source license has been specified.
