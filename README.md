@@ -73,6 +73,11 @@ Advisors: Dr. Dana Dghaym and Dr. Imran Zualkernan (as credited in the 2026 comp
 
 Open the public demo or download `index.html` and open it in a modern browser. The standalone build requires no API keys, database or local server. The root `index.html` is the GitHub Pages deployment build.
 
+## Research Posters
+
+- [AUS Senior Design Competition Poster (PDF)](Competition%20Poster.pdf): Research methodology, experimental results and project impact.
+- [AURAK Excellence Awards 2026 Poster (PDF)](AURAK%20Poster.pdf): Experimental validation, prototype demonstration and commercial potential.
+
 ## Ceremony Group Photo
 
 ![Ceremony group photo at the AUS Engineering Senior Design Projects Competition](ceremony-group-photo.webp)
