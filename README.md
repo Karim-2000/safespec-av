@@ -75,8 +75,21 @@ Open the public demo or download `index.html` and open it in a modern browser. T
 
 ## Research Posters
 
-- [AUS Senior Design Competition Poster (PDF)](Competition%20Poster.pdf): Research methodology, experimental results and project impact.
-- [AURAK Excellence Awards 2026 Poster (PDF)](AURAK%20Poster.pdf): Experimental validation, prototype demonstration and commercial potential.
+### AUS Senior Design Competition Poster
+
+Research methodology, experimental results and project impact.
+
+[![Full AUS Senior Design Competition research poster](competition-poster-preview.webp)](Competition%20Poster.pdf)
+
+[Open original PDF](Competition%20Poster.pdf)
+
+### AURAK Excellence Awards 2026 Poster
+
+Experimental validation, prototype demonstration and commercial potential.
+
+[![Full AURAK Excellence Awards 2026 research poster](aurak-poster-preview.webp)](AURAK%20Poster.pdf)
+
+[Open original PDF](AURAK%20Poster.pdf)
 
 ## Ceremony Group Photo
 
